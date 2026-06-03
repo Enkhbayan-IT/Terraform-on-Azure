@@ -1,2 +1,15 @@
-# Terraform-on-Azure
-Terraform on Azure – Infrastructure as Code projects, labs, and production-style deployments for Azure Cloud Engineering.
+# Terraform on Azure
+
+This repository contains Terraform projects, labs, and Infrastructure as Code (IaC) deployments for Microsoft Azure.
+
+## Topics Covered
+
+- Resource Groups
+- Virtual Networks
+- Network Security Groups
+- Virtual Machines
+- Storage Accounts
+- Azure Identity & Access Management
+- Terraform Modules
+- Remote State
+- CI/CD with GitHub Actions
